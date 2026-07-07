@@ -1,0 +1,31 @@
+# Sensitive configuration files - NEVER UPLOAD THESE!
+config.js
+.env
+.env.local
+*.private.*
+
+# AWS credentials
+.aws/
+aws-credentials.json
+
+# Node modules (if you add backend later)
+node_modules/
+package-lock.json
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+.cache/
