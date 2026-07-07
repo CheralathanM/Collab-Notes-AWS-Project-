@@ -146,9 +146,13 @@ MIT License
 
 ## 👤 Author
 
-Your Name - [@yourhandle](https://twitter.com/yourhandle)
+Cheralathan M
 
 ## 🙏 Acknowledgments
 
 - Font Awesome for icons
 - AWS for cloud infrastructure
+
+## Deployment Status
+
+This project was originally built on AWS using Amazon S3, AWS Lambda, Amazon Cognito, API Gateway, and DynamoDB. The original cloud resources used during development are no longer active, so this repository is shared as a source-code and architecture project rather than a live deployment.
